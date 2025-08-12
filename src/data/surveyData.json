@@ -1,0 +1,72 @@
+[
+  {
+    "title": "Treatment Preference for Treating Moderate to Severe Psoriasis",
+    "scale": 5,
+    "columns": ["Methotrexate", "Cyclosporine", "Apremilast", "Tofacitinib"],
+    "rows": [
+      "Onset of action",
+      "Overall efficacy",
+      "Overall Safety",
+      "Long-term disease control or remission",
+      "Comorbidity"
+    ]
+  },
+  {
+    "title": "Treatment Preference for Treating Mild to Moderate Atopic Dermatitis (Age 0–6 years)",
+    "scale": 6,
+    "columns": [
+      "Topical Corticosteroids",
+      "Tacrolimus 0.03%",
+      "Tacrolimus 0.1%",
+      "Pimecrolimus",
+      "Crisaborole",
+      "Topical Tofacitinib"
+    ],
+    "rows": [
+      "Onset of action",
+      "Itch relief",
+      "Overall efficacy",
+      "Control on flares",
+      "Safety",
+      "Long-term disease control or remission"
+    ]
+  },
+  {
+    "title": "Treatment Preference for Treating Mild to Moderate Atopic Dermatitis (Age >6–12 years)",
+    "scale": 6,
+    "columns": [
+      "Topical Corticosteroids",
+      "Tacrolimus 0.03%",
+      "Tacrolimus 0.1%",
+      "Pimecrolimus",
+      "Crisaborole",
+      "Topical Tofacitinib"
+    ],
+    "rows": [
+      "Onset of action",
+      "Itch relief",
+      "Overall efficacy",
+      "Control on flares",
+      "Safety",
+      "Long-term disease control or remission"
+    ]
+  },
+  {
+    "title": "Treatment Preference for Treating Mild to Moderate Atopic Dermatitis (Adolescent & Adults)",
+    "scale": 6,
+    "columns": [
+      "Topical Corticosteroids",
+      "Tacrolimus 0.1%",
+      "Crisaborole",
+      "Topical Tofacitinib"
+    ],
+    "rows": [
+      "Onset of action",
+      "Itch relief",
+      "Overall efficacy",
+      "Control on flares",
+      "Safety",
+      "Long-term disease control or remission"
+    ]
+  }
+]
